@@ -18,7 +18,7 @@
 
 Примеры:
   # только SQL по уже загруженным данным (preset берётся из счётчика строк)
-  python3 run_benchmark.py --preset medium --sql-only --repeats 3
+  python3 run_benchmark.py --preset medium --sql--repeats 3
 
   # полный цикл: generate → load → sql → spark
   python3 run_benchmark.py --preset medium --full --seed 42 --repeats 3
